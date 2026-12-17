@@ -9,7 +9,7 @@ I build practical software that turns data into useful applications. I'm pursuin
   <a href="https://github.com/manojkumarramakuri?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/GitHub-Explore%20repositories-24292F?logo=github&logoColor=white"></a>
 </p>
 
-## Featured project
+## Featured projects
 
 ### [StockWise AI](https://github.com/manojkumarramakuri/stockwise-ai)
 
@@ -26,11 +26,20 @@ The public repository includes the application snapshot and project documentatio
 
 [Explore the source code](https://github.com/manojkumarramakuri/stockwise-ai) · [Read the project documentation](https://github.com/manojkumarramakuri/stockwise-ai/blob/main/README.md) · [View CI](https://github.com/manojkumarramakuri/stockwise-ai/actions)
 
+### More projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [Neural Network Playground](https://github.com/manojkumarramakuri/neural-network-playground) | Interactive feed-forward neural network training, architecture editing, decision boundaries and held-out metrics. | JavaScript, HTML Canvas, backpropagation |
+| [Smart Racing AI](https://github.com/manojkumarramakuri/smart-racing-ai) | Browser arcade racing prototype with telemetry ingestion, exploratory gameplay analytics and ML baselines. | Three.js, FastAPI, Streamlit, scikit-learn |
+| [AgriSense ML Lab](https://github.com/manojkumarramakuri/agrisense-ml-lab) | 14 interactive ML and DL teaching experiments, with a synthetic agriculture dataset and optional data upload. | Python, TensorFlow, scikit-learn, Streamlit |
+| [Personal Portfolio](https://github.com/manojkumarramakuri/personal-portfolio) | Responsive developer website, project case studies and links to source repositories. | HTML, CSS, JavaScript |
+
 ## Technical toolkit
 
 | Area | Technologies |
 |---|---|
-| Programming | Python, SQL, Java |
+| Programming | Python, SQL, Java, JavaScript |
 | Machine learning | Scikit-learn, XGBoost, TensorFlow, Keras |
 | Data analysis | Pandas, NumPy, Matplotlib, Plotly |
 | Backend and applications | FastAPI, REST APIs, Streamlit, SQLite |
@@ -41,7 +50,7 @@ The public repository includes the application snapshot and project documentatio
 
 - Improving the reproducibility, test coverage and documentation of StockWise AI.
 - Exploring explainable machine learning and robust data validation.
-- Developing practical Python applications, including Smart Racing AI, a gameplay analytics project whose source is not yet published here.
+- Improving the published Smart Racing AI, Neural Network Playground and AgriSense ML Lab prototypes.
 
 ## Education
 
