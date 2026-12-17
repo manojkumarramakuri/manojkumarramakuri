@@ -35,6 +35,18 @@ The public repository includes the application snapshot and project documentatio
 | [AgriSense ML Lab](https://github.com/manojkumarramakuri/agrisense-ml-lab) | 14 interactive ML and DL teaching experiments, with a synthetic agriculture dataset and optional data upload. | Python, TensorFlow, scikit-learn, Streamlit |
 | [Personal Portfolio](https://github.com/manojkumarramakuri/personal-portfolio) | Responsive developer website, project case studies and links to source repositories. | HTML, CSS, JavaScript |
 
+### Verified development snapshots
+
+These are recovered source milestones, not retroactive GitHub commits. Each project's history file distinguishes the original archive/file metadata from the actual publication date.
+
+| Project | Earliest recovered source evidence |
+|---|---|
+| [StockWise AI](https://github.com/manojkumarramakuri/stockwise-ai/blob/main/DEVELOPMENT_HISTORY.md) | 9 Oct 2026 — original Git commit |
+| [Neural Network Playground](https://github.com/manojkumarramakuri/neural-network-playground/blob/main/DEVELOPMENT_HISTORY.md) | 27 Oct 2026 — local HTML snapshot |
+| [Smart Racing AI](https://github.com/manojkumarramakuri/smart-racing-ai/blob/main/DEVELOPMENT_HISTORY.md) | 27 Oct 2026 — source archive |
+| [AgriSense ML Lab](https://github.com/manojkumarramakuri/agrisense-ml-lab/blob/main/DEVELOPMENT_HISTORY.md) | 2 Nov 2026 — source archive |
+| [Personal Portfolio](https://github.com/manojkumarramakuri/personal-portfolio/blob/main/DEVELOPMENT_HISTORY.md) | 18 Nov 2026 — source archives |
+
 ## Technical toolkit
 
 | Area | Technologies |
